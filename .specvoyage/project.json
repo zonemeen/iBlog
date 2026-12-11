@@ -1,0 +1,12 @@
+{
+  "checks": [
+    {
+      "name": "fixture-check",
+      "argv": [
+        "python3",
+        "test_app.py"
+      ],
+      "timeout_seconds": 60
+    }
+  ]
+}
