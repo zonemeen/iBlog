@@ -4,7 +4,11 @@
       "name": "fixture-check",
       "argv": [
         "python3",
-        "test_app.py"
+        "-m",
+        "unittest",
+        "discover",
+        "-p",
+        "test_*.py"
       ],
       "timeout_seconds": 60
     }
